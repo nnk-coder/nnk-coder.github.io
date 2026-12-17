@@ -10,20 +10,20 @@
 <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#11201C;
-    --paper:#EEF0EC;
-    --paper-2:#E3E7E2;
-    --rule:#C0C7BF;
-    --rule-dark:#2E463F;
-    --text:#17241F;
-    --text-mute:#5A6862;
-    --text-on-ink:#DDE4DF;
-    --text-on-ink-mute:#8FA39A;
-    --accent:#0F7A6B;
-    --accent-bright:#33A392;
-    --signal:#B8852A;
-    --measure:62ch;
-    --gutter:9rem;
+    --ink:#0B2A38;
+    --paper:#F2F5F6;
+    --paper-2:#E6EBEC;
+    --rule:#C9D3D6;
+    --rule-dark:#174A60;
+    --text:#102830;
+    --text-mute:#55656D;
+    --text-on-ink:#DAE8EE;
+    --text-on-ink-mute:#8CA8B5;
+    --accent:#15607F;
+    --accent-bright:#3FA8CC;
+    --signal:#C98A2E;
+    --measure:78ch;
+    --gutter:7rem;
     --pad-x:clamp(1.25rem,4vw,5rem);
   }
 
@@ -54,7 +54,7 @@
   section{padding-block:clamp(3.25rem,6.5vw,5.75rem)}
   .sec-head{margin:0 0 clamp(1.75rem,3.2vw,2.5rem)}
   .sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem)}
-  .sec-head p{margin-top:.6rem;color:var(--text-mute);max-width:62ch;font-size:1rem}
+  .sec-head p{margin-top:.6rem;color:var(--text-mute);max-width:78ch;font-size:1rem}
 
   /* ---------- nav ---------- */
   .bar{position:sticky;top:0;z-index:30;background:var(--ink);border-bottom:1px solid var(--rule-dark)}
@@ -71,26 +71,26 @@
   .hero__in{
     position:relative;
     display:grid;
-    grid-template-columns:minmax(0,1fr) auto;
+    grid-template-columns:auto minmax(0,1fr);
     column-gap:clamp(2rem,5vw,4.5rem);
     align-items:start;
   }
-  .hero__text{grid-column:1;grid-row:1}
-  .hero h1{font-size:clamp(1.9rem,4.6vw,3.6rem);color:#F2F6F3;max-width:30ch;font-weight:500}
-  .hero__lede{margin-top:clamp(1.25rem,2.4vw,1.9rem);font-size:clamp(1.0625rem,1.7vw,1.25rem);line-height:1.55;color:var(--text-on-ink);max-width:64ch}
+  .hero__text{grid-column:2;grid-row:1}
+  .hero h1{font-size:clamp(1.9rem,4.6vw,3.6rem);color:#EFF3F7;max-width:30ch;font-weight:500}
+  .hero__lede{margin-top:clamp(1.25rem,2.4vw,1.9rem);font-size:clamp(1.0625rem,1.7vw,1.25rem);line-height:1.55;color:var(--text-on-ink);max-width:80ch}
   .hero__photo{
-    grid-column:2;grid-row:1;
+    grid-column:1;grid-row:1;
     display:block;
     align-self:start;
-    margin-top:.35rem;
-    width:clamp(132px,15.5vw,200px);
-    aspect-ratio:1;
-    height:auto;
+    margin-top:calc(.07 * clamp(1.9rem,4.6vw,3.6rem));
+    width:calc(3.42 * clamp(1.9rem,4.6vw,3.6rem));
+    height:calc(3.42 * clamp(1.9rem,4.6vw,3.6rem));
+    flex:none;
     border-radius:50%;
     object-fit:cover;
     box-shadow:
-      0 0 0 9px rgba(17,32,28,.66),
-      0 0 0 10px rgba(51,163,146,.5),
+      0 0 0 9px rgba(11,42,56,.66),
+      0 0 0 10px rgba(63,168,204,.55),
       0 20px 44px rgba(0,0,0,.4);
   }
   .hero .vals{grid-column:1/-1;grid-row:2}
@@ -110,21 +110,21 @@
   .vals{margin-top:clamp(2.25rem,4.5vw,3.25rem);border-top:1px solid var(--rule-dark);display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr))}
   .val{position:relative;padding:1.3rem 1.5rem 0 0}
   .val::before{content:"";position:absolute;top:-1px;left:0;width:1px;height:11px;background:var(--accent-bright)}
-  .val__fig{display:block;font-family:Spectral,Georgia,serif;font-size:clamp(1.55rem,2.9vw,2.15rem);font-weight:500;color:#F2F6F3;line-height:1;letter-spacing:-.02em}
+  .val__fig{display:block;font-family:Spectral,Georgia,serif;font-size:clamp(1.55rem,2.9vw,2.15rem);font-weight:500;color:#EFF3F7;line-height:1;letter-spacing:-.02em}
   .val__cap{display:block;margin-top:.55rem;font-size:.875rem;color:var(--text-on-ink-mute);max-width:28ch;line-height:1.45}
 
   /* ---------- end-to-end products band ---------- */
   .prod{background:var(--ink);color:var(--text-on-ink);border-top:1px solid var(--rule-dark);padding-block:clamp(2.5rem,4.5vw,3.5rem)}
-  .prod h2{color:#F2F6F3;font-size:clamp(1.3rem,2.6vw,1.75rem);max-width:34ch}
+  .prod h2{color:#EFF3F7;font-size:clamp(1.3rem,2.6vw,1.75rem);max-width:46ch}
   .prod__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:clamp(1.5rem,3vw,3rem);margin-top:1.6rem}
   .prod__item{border-top:1px solid var(--rule-dark);padding-top:1.1rem}
-  .prod__item h3{color:#F2F6F3;font-size:1.0625rem;margin-bottom:.45rem}
+  .prod__item h3{color:#EFF3F7;font-size:1.0625rem;margin-bottom:.45rem}
   .prod__item p{font-size:.9375rem;color:var(--text-on-ink-mute);line-height:1.55}
 
   /* ---------- work records ---------- */
   .rec{border-top:1px solid var(--rule);padding-block:clamp(1.75rem,3.2vw,2.5rem)}
   .rec:last-of-type{border-bottom:1px solid var(--rule)}
-  .rec h3{font-size:clamp(1.1875rem,2.2vw,1.4375rem);margin-bottom:.2rem;max-width:34ch}
+  .rec h3{font-size:clamp(1.1875rem,2.2vw,1.4375rem);margin-bottom:.2rem;max-width:48ch}
   .rec__org{font-size:.9375rem;color:var(--accent);font-weight:500;margin-bottom:1.3rem}
   .rec__fields{
     display:grid;
@@ -159,7 +159,7 @@
   .proto__mark{font-size:.8125rem;color:var(--text-mute);font-weight:500;padding-top:.45rem}
   .proto__in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,16rem);gap:clamp(1.5rem,3vw,2.75rem);align-items:start}
   .proto__body{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(1.5rem,3vw,2.75rem);align-items:start}
-  .proto__body > h3{grid-column:1/-1;font-size:clamp(1.125rem,2vw,1.35rem);margin-bottom:.85rem;max-width:40ch}
+  .proto__body > h3{grid-column:1/-1;font-size:clamp(1.125rem,2vw,1.35rem);margin-bottom:.85rem;max-width:56ch}
   .proto__body > .proto__link{grid-column:1/-1;justify-self:start}
   .proto__ps h4{font-family:"IBM Plex Sans",sans-serif;font-size:.8125rem;font-weight:600;color:var(--text-mute);margin-bottom:.25rem}
   .proto__ps p{font-size:.9688rem}
@@ -182,18 +182,6 @@
   .cap h3{font-size:1.125rem;margin-bottom:.5rem}
   .cap p{font-size:.9688rem}
 
-  /* ---------- writing ---------- */
-  .pieces{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));
-    column-gap:clamp(2rem,4vw,4rem);
-    border-bottom:1px solid var(--rule);
-  }
-  .piece{border-top:1px solid var(--rule);padding-block:1.3rem;display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:0 1.25rem;align-items:start}
-  .piece__when{font-size:.8125rem;color:var(--text-mute);font-weight:500;padding-top:.3rem}
-  .piece h3{font-size:1.0625rem;margin-bottom:.3rem}
-  .piece p{font-size:.9375rem;color:var(--text-mute)}
-
   /* ---------- timeline ---------- */
   .tls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,25rem),1fr));gap:0 clamp(2rem,4vw,4rem);align-items:start}
   .tl{border-top:1px solid var(--rule)}
@@ -206,10 +194,10 @@
   /* ---------- contact ---------- */
   .end{background:var(--ink);color:var(--text-on-ink)}
   .end__in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(1.75rem,4vw,4rem);align-items:start}
-  .end h2{color:#F2F6F3;font-size:clamp(1.5rem,3.2vw,2.3rem);max-width:26ch}
-  .end p{margin-top:1rem;max-width:46ch;color:var(--text-on-ink)}
+  .end h2{color:#EFF3F7;font-size:clamp(1.5rem,3.2vw,2.3rem);max-width:34ch}
+  .end p{margin-top:1rem;max-width:62ch;color:var(--text-on-ink)}
   .end__links{display:flex;flex-direction:column;gap:.85rem;align-items:flex-start;padding-top:.4rem}
-  .end__links a{color:#F2F6F3;text-decoration:none;font-size:1.0625rem;border-bottom:1px solid var(--accent-bright);padding-bottom:2px}
+  .end__links a{color:#EFF3F7;text-decoration:none;font-size:1.0625rem;border-bottom:1px solid var(--accent-bright);padding-bottom:2px}
   .end__links a:hover{color:var(--accent-bright)}
   .end__note{font-size:.875rem;color:var(--text-on-ink-mute);margin-top:1.4rem;max-width:none}
   @media (max-width:56rem){.end__in{grid-template-columns:minmax(0,1fr)}}
@@ -307,6 +295,19 @@
     .row__mark,.proto__mark{padding-top:0;margin-bottom:.5rem}
     .tl__when{white-space:normal}
   }
+  .hero__demos{grid-column:1/-1;margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(63,168,204,.22);font-size:.82rem;letter-spacing:.02em;color:var(--text-on-ink-mute)}
+  .hero__demos a{color:var(--accent-bright);border-bottom:1px solid rgba(63,168,204,.45);padding-bottom:1px;white-space:nowrap}
+  .hero__demos a:hover{border-bottom-color:var(--accent-bright)}
+  .hero__demos span{opacity:.5;padding:0 .35rem}
+  .hero__demos .hero__cv{float:right;border:1px solid rgba(63,168,204,.45);border-radius:2px;padding:.4rem .85rem;color:var(--accent-bright);font-weight:500}
+  .hero__demos .hero__cv:hover{background:rgba(63,168,204,.12);border-color:var(--accent-bright)}
+  @media (max-width:46rem){.hero__demos .hero__cv{float:none;display:inline-block;margin-top:.9rem}}
+  .ach{border-top:1px solid var(--rule);padding-top:1.4rem;margin-top:.5rem}
+  .ach h4{font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text-mute);margin:0 0 1rem}
+  .ach__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem 2rem}
+  .ach__item{display:flex;flex-direction:column;gap:.3rem}
+  .ach__fig{font-family:"IBM Plex Sans",sans-serif;font-size:.95rem;font-weight:600;color:var(--accent);line-height:1.25}
+  .ach__cap{font-size:.86rem;color:var(--text-mute);line-height:1.5}
 </style>
 </head>
 <body>
@@ -319,7 +320,6 @@
       <a href="#work">Work</a>
       <a href="#prototypes">Prototypes</a>
       <a href="#capability">Capability</a>
-      <a href="#writing">Writing</a>
       <a href="#background">Background</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -331,20 +331,20 @@
   <svg class="hero__bg" aria-hidden="true" viewBox="0 0 1200 620" preserveAspectRatio="xMidYMid slice">
     <defs>
       <pattern id="strata" width="60" height="60" patternUnits="userSpaceOnUse">
-        <path d="M60 0H0V60" fill="none" stroke="#2A413A" stroke-width="1"/>
+        <path d="M60 0H0V60" fill="none" stroke="#164458" stroke-width="1"/>
       </pattern>
       <linearGradient id="sweepGrad" x1="0" x2="1" y1="0" y2="0">
-        <stop offset="0%" stop-color="#33A392" stop-opacity="0"/>
-        <stop offset="50%" stop-color="#33A392" stop-opacity=".5"/>
-        <stop offset="100%" stop-color="#33A392" stop-opacity="0"/>
+        <stop offset="0%" stop-color="#3FA8CC" stop-opacity="0"/>
+        <stop offset="50%" stop-color="#3FA8CC" stop-opacity=".5"/>
+        <stop offset="100%" stop-color="#3FA8CC" stop-opacity="0"/>
       </linearGradient>
     </defs>
 
     <rect width="1200" height="620" fill="url(#strata)" opacity="0.5"/>
-    <path d="M0 300H1200" stroke="#33A392" stroke-width="1" opacity="0.22"/>
-    <path d="M780 0V620" stroke="#33A392" stroke-width="1" opacity="0.22"/>
+    <path d="M0 300H1200" stroke="#3FA8CC" stroke-width="1" opacity="0.22"/>
+    <path d="M780 0V620" stroke="#3FA8CC" stroke-width="1" opacity="0.22"/>
 
-    <g fill="#33A392">
+    <g fill="#3FA8CC">
       <rect class="plot p1" x="840" y="120" width="60" height="60" fill-opacity="0.5"/>
       <rect class="plot p2" x="960" y="240" width="60" height="60" fill-opacity="0.32"/>
       <rect class="plot p3" x="900" y="360" width="60" height="60" fill-opacity="0.5"/>
@@ -353,13 +353,13 @@
       <rect class="plot p6" x="840" y="480" width="60" height="60" fill-opacity="0.38"/>
     </g>
 
-    <g stroke="#33A392" stroke-opacity=".3" stroke-width="1" fill="none">
+    <g stroke="#3FA8CC" stroke-opacity=".3" stroke-width="1" fill="none">
       <path class="edge" d="M880 170 L990 110 M880 170 L990 230 M880 170 L990 350"/>
       <path class="edge" d="M880 300 L990 110 M880 300 L990 230 M880 300 L990 350"/>
       <path class="edge" d="M880 430 L990 230 M880 430 L990 350"/>
       <path class="edge" d="M990 110 L1110 240 M990 230 L1110 240 M990 350 L1110 240"/>
     </g>
-    <g fill="#33A392">
+    <g fill="#3FA8CC">
       <circle class="node" cx="880" cy="170" r="3"/>
       <circle class="node" cx="880" cy="300" r="3" style="animation-delay:1.5s"/>
       <circle class="node" cx="880" cy="430" r="3" style="animation-delay:1.6s"/>
@@ -374,11 +374,12 @@
 
   <div class="wrap hero__in">
     <div class="hero__text">
-      <h1>I have worked the full arc of carbon projects — ARR and biochar — from feasibility to the evidence trail that survives a verifier.</h1>
+      <h1>I build the product, the operating model and the commercial case behind climate programmes at scale.</h1>
       <p class="hero__lede">
-        Product leader and consultant for end-to-end carbon projects. I build the
-        AI, geospatial and digital MRV systems that make the claim defensible —
-        and the field operations that hold it up.
+        I have originated $100M+ in programme funding,
+        established and directed a country subsidiary, and built the product, GIS,
+        data science and analytics functions that carried a company from twelve
+        people to two hundred.
       </p>
     </div>
     <img class="hero__photo" src="portrait-2.jpg" width="400" height="400" alt="Nikhil Kulkarni" decoding="async">
@@ -400,6 +401,9 @@
         <span class="val__fig">1 patent</span>
         <span class="val__cap">Digital MRV using AI to measure carbon sequestration, filed with the Swedish PRV</span>
       </div>
+      <p class="hero__demos">
+        Live demos<span>&middot;</span><a href="https://arr-feasibility-prototype-nbcpnju6hdfbotjectrb4a.streamlit.app/" rel="noopener">ARR feasibility</a><span>&middot;</span><a href="https://nnk-coder.github.io/solar-asset-assessment/" rel="noopener">Solar asset diligence</a><span>&middot;</span><a href="https://nnk-coder.github.io/hyperspectral-sapling-detection/" rel="noopener">Sapling detection</a><span>&middot;</span><a href="https://nnk-coder.github.io/nashik-kumbh-readiness/" rel="noopener">Crowd capacity</a><a class="hero__cv" href="https://nnk-coder.github.io/Nikhil-Kulkarni-CV.pdf" rel="noopener">Download CV (PDF)</a>
+      </p>
     </div>
   </div>
 </section>
@@ -407,9 +411,9 @@
 <section class="prod">
   <div class="wrap">
     <div class="row">
-      <div class="row__mark" style="color:var(--text-on-ink-mute)">Products built</div>
+      <div class="row__mark" style="color:var(--text-on-ink-mute)">Scope of ownership</div>
       <div class="row__body row__body--wide">
-        <h2>Two carbon project types, managed end to end in software I built.</h2>
+        <h2>Two carbon project types owned end to end, from first parcel to issued credit.</h2>
         <div class="prod__grid">
           <div class="prod__item">
             <h3>ARR — afforestation, reforestation, revegetation</h3>
@@ -430,8 +434,8 @@
     <div class="row sec-head rise">
       <div class="row__mark">Selected work</div>
       <div class="row__body">
-        <h2>Three problems worth describing in detail</h2>
-        <p>Carbon projects rarely fail on intent. They fail on the gap between what a methodology requires and what a field team can actually record.</p>
+        <h2>Three decisions that changed the economics</h2>
+        <p>Carbon projects rarely fail on intent. They fail on the gap between what a methodology requires and what a field team can actually record, and that gap is a leadership problem before it is a software one.</p>
       </div>
     </div>
 
@@ -470,12 +474,12 @@
           <div class="rec__field rec__field--did">
             <h4>What I did</h4>
             <ul class="ticks">
-              <li>Owned product vision, strategy and roadmap for the AI and dMRV platform, converting Verra VCS methodology and investor-reporting constraints into epics and acceptance criteria.</li>
-              <li>Architected an offline-first application suite — role-based access control, offline task scheduling and reporting, sync-on-reconnect conflict resolution, asset tracking.</li>
-              <li>Ran site-suitability assessment and plantation planning from multispectral imagery and LULC classification, before capital was committed.</li>
-              <li>Led integration of computer-vision models, geospatial AI and statistical analysis for drone image analytics.</li>
-              <li>Shipped a nursery management tool tracking sapling growth across 27 remote nurseries, with automated expert escalation on reporting.</li>
-              <li>Coordinated Legal, Compliance and third-party auditors so every release met regulatory and responsible-AI requirements.</li>
+              <li>Set product vision and strategy for the AI and dMRV platform, and held the roadmap against three masters at once: an enterprise funder, two registries and an external auditor.</li>
+              <li>Built and led the product, GIS, data science and business analytics functions from zero, hiring into them as the company went from twelve people to two hundred.</li>
+              <li>Reported to the CEO on product, technology and operations, and carried the programme numbers into quarterly reporting for AstraZeneca and external audit.</li>
+              <li>Made the architecture call that the field defines the system, not the office: offline-first, sync on reconnect, designed for teams working beyond network coverage.</li>
+              <li>Governed delivery across five partner organisations and 1,000 field users, with Legal, Compliance and third-party auditors in the release path for regulatory and responsible-AI requirements.</li>
+              <li>Directed the technical bets underneath: computer vision and geospatial AI for drone analytics, site suitability from multispectral imagery, nursery tracking across 27 remote sites.</li>
             </ul>
           </div>
           <div class="rec__field rec__field--out">
@@ -515,6 +519,35 @@
           <strong>Patent filed — Swedish Patent and Registration Office, 2150439-4</strong>
           <span>Digital MRV using AI and machine learning models for automated measurement of carbon sequestration.</span>
         </div>
+        <div class="ach">
+          <h4>Also on the record</h4>
+          <div class="ach__grid">
+            <div class="ach__item">
+              <span class="ach__fig">Director, Earthtree Enviro</span>
+              <span class="ach__cap">Established Earthbanc's Indian subsidiary and ran it for two years, growing the country presence from one person to a full in-country team.</span>
+            </div>
+            <div class="ach__item">
+              <span class="ach__fig">Vertical SaaS business</span>
+              <span class="ach__cap">Opened client-facing partnerships and vertical SaaS proposals with Indian enterprise accounts, including Greening India with Zomato.</span>
+            </div>
+            <div class="ach__item">
+              <span class="ach__fig">UNCCD COP16, Saudi Arabia</span>
+              <span class="ach__cap">Represented Earthbanc for partnerships and business development at the convention, alongside a dMRV workshop for Business Sweden at the Swedish Embassy.</span>
+            </div>
+            <div class="ach__item">
+              <span class="ach__fig">CORSIA advisory</span>
+              <span class="ach__cap">Advised a Big Four partner on business expansion into CORSIA, through independent consultancy with Urestore Ecosolutions.</span>
+            </div>
+            <div class="ach__item">
+              <span class="ach__fig">Verra and Isometric</span>
+              <span class="ach__cap">Two registries productised into shipped features, acceptance criteria and an audit-ready evidence trail across ARR and biochar.</span>
+            </div>
+            <div class="ach__item">
+              <span class="ach__fig">12 to 200 people</span>
+              <span class="ach__cap">Built the product, GIS, data science and business analytics functions from zero while the company scaled, reporting directly to the CEO.</span>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -525,20 +558,20 @@
     <div class="row sec-head rise">
       <div class="row__mark">Prototypes</div>
       <div class="row__body">
-        <h2>Things I built to test whether an idea holds</h2>
-        <p>Four working prototypes, each taking a problem that is normally answered by an expensive site visit and asking whether open data and a model can answer it first. All are live — open them and press the buttons.</p>
+        <h2>I still build the thing myself</h2>
+        <p>Four working prototypes, each taking a problem that is normally answered by an expensive site visit and asking whether open data and a model can answer it first. Running a function has never meant losing the ability to test a hypothesis in a week. All are live — open them and press the buttons.</p>
       </div>
     </div>
 
     <svg class="pipe" viewBox="0 0 900 60" aria-hidden="true" preserveAspectRatio="xMidYMid meet">
-      <line x1="40" y1="28" x2="860" y2="28" stroke="#C0C7BF" stroke-width="1"/>
-      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="#5A6862" text-anchor="middle">
-        <g class="stage stage--1"><circle cx="40" cy="28" r="5" fill="#0F7A6B"/><text x="40" y="52">imagery</text></g>
-        <g class="stage stage--2"><circle cx="313" cy="28" r="5" fill="#0F7A6B"/><text x="313" y="52">spectral bands</text></g>
-        <g class="stage stage--3"><circle cx="587" cy="28" r="5" fill="#0F7A6B"/><text x="587" y="52">model</text></g>
-        <g class="stage stage--4"><circle cx="860" cy="28" r="5" fill="#0F7A6B"/><text x="860" y="52">decision</text></g>
+      <line x1="40" y1="28" x2="860" y2="28" stroke="#C9D3D6" stroke-width="1"/>
+      <g font-family="IBM Plex Sans, sans-serif" font-size="11" fill="#55656D" text-anchor="middle">
+        <g class="stage stage--1"><circle cx="40" cy="28" r="5" fill="#15607F"/><text x="40" y="52">imagery</text></g>
+        <g class="stage stage--2"><circle cx="313" cy="28" r="5" fill="#15607F"/><text x="313" y="52">spectral bands</text></g>
+        <g class="stage stage--3"><circle cx="587" cy="28" r="5" fill="#15607F"/><text x="587" y="52">model</text></g>
+        <g class="stage stage--4"><circle cx="860" cy="28" r="5" fill="#15607F"/><text x="860" y="52">decision</text></g>
       </g>
-      <circle class="pulse" cx="40" cy="28" r="4" fill="#33A392"/>
+      <circle class="pulse" cx="40" cy="28" r="4" fill="#3FA8CC"/>
     </svg>
 
     <article class="proto rise">
@@ -548,35 +581,35 @@
           <h3>ARR Feasibility Analysis — VM0047 eligibility screening for India</h3>
           <div class="proto__ps">
             <h4>The problem</h4>
-            <p>Land only qualifies for ARR under VM0047 if it has been non-forest for the full lookback period. Developers routinely discover a parcel is ineligible after spending months on it, because checking properly means stitching together several satellite datasets that disagree with each other.</p>
+            <p>Land only qualifies for ARR under VM0047 if it has been non-forest for the whole lookback period. Checking that properly means reconciling satellite datasets that disagree, so developers discover a parcel is ineligible months too late.</p>
           </div>
           <div class="proto__ps">
             <h4>The solution</h4>
-            <p>Upload parcels as KML, KMZ or GeoJSON, or draw them on the map, and get eligible area back in minutes. Three datasets rather than one: current land cover catches natural regrowth, Hansen's loss-year band catches land that was forest until recently, and the 2000 canopy baseline catches the rest. Forest definition is configurable — the India FSI/UNFCCC default is 10% canopy, 1.0 ha minimum, 2 m height. Results come back in three classes, not two, because land that is merely <em>flagged</em> — wetland, steep slope, protected-area overlap — is often recoverable with documentation and should not be silently discarded.</p>
+            <p>Upload parcels as KML, KMZ or GeoJSON and get eligible area back in minutes, from three datasets instead of one. Results come back in three classes, because flagged land is often recoverable with documentation.</p>
           </div>
           <a class="proto__link" href="https://arr-feasibility-prototype-nbcpnju6hdfbotjectrb4a.streamlit.app/" rel="noopener">Open the live app</a>
         </div>
         <div>
           <div class="proto__vis">
             <svg viewBox="0 0 300 200" aria-label="Parcels resolving into eligible, flagged and ineligible classes">
-              <rect width="300" height="200" fill="#11201C"/>
-              <g stroke="#2A413A" stroke-width="1">
+              <rect width="300" height="200" fill="#0B2A38"/>
+              <g stroke="#164458" stroke-width="1">
                 <path d="M0 50H300M0 100H300M0 150H300M75 0V200M150 0V200M225 0V200"/>
               </g>
               <g>
-                <rect class="cls" style="animation-delay:.2s" x="18" y="18" width="48" height="60" fill="#33A392" fill-opacity=".55"/>
-                <rect class="cls" style="animation-delay:.45s" x="88" y="30" width="52" height="42" fill="#33A392" fill-opacity=".4"/>
-                <rect class="cls" style="animation-delay:.7s" x="166" y="22" width="44" height="52" fill="#B8852A" fill-opacity=".55"/>
-                <rect class="cls" style="animation-delay:.95s" x="232" y="36" width="50" height="40" fill="#33A392" fill-opacity=".45"/>
-                <rect class="cls" style="animation-delay:1.2s" x="24" y="104" width="54" height="46" fill="#B8852A" fill-opacity=".4"/>
-                <rect class="cls" style="animation-delay:1.45s" x="100" y="112" width="46" height="54" fill="#33A392" fill-opacity=".5"/>
-                <rect class="cls" style="animation-delay:1.7s" x="172" y="118" width="52" height="44" fill="#5A6862" fill-opacity=".5"/>
-                <rect class="cls" style="animation-delay:1.95s" x="240" y="108" width="42" height="56" fill="#33A392" fill-opacity=".35"/>
+                <rect class="cls" style="animation-delay:.2s" x="18" y="18" width="48" height="60" fill="#3FA8CC" fill-opacity=".55"/>
+                <rect class="cls" style="animation-delay:.45s" x="88" y="30" width="52" height="42" fill="#3FA8CC" fill-opacity=".4"/>
+                <rect class="cls" style="animation-delay:.7s" x="166" y="22" width="44" height="52" fill="#C98A2E" fill-opacity=".55"/>
+                <rect class="cls" style="animation-delay:.95s" x="232" y="36" width="50" height="40" fill="#3FA8CC" fill-opacity=".45"/>
+                <rect class="cls" style="animation-delay:1.2s" x="24" y="104" width="54" height="46" fill="#C98A2E" fill-opacity=".4"/>
+                <rect class="cls" style="animation-delay:1.45s" x="100" y="112" width="46" height="54" fill="#3FA8CC" fill-opacity=".5"/>
+                <rect class="cls" style="animation-delay:1.7s" x="172" y="118" width="52" height="44" fill="#55656D" fill-opacity=".5"/>
+                <rect class="cls" style="animation-delay:1.95s" x="240" y="108" width="42" height="56" fill="#3FA8CC" fill-opacity=".35"/>
               </g>
-              <g font-family="IBM Plex Sans, sans-serif" font-size="9" fill="#8FA39A">
-                <circle cx="14" cy="188" r="3" fill="#33A392"/><text x="22" y="191">eligible</text>
-                <circle cx="88" cy="188" r="3" fill="#B8852A"/><text x="96" y="191">flagged</text>
-                <circle cx="168" cy="188" r="3" fill="#5A6862"/><text x="176" y="191">ineligible</text>
+              <g font-family="IBM Plex Sans, sans-serif" font-size="9" fill="#8CA8B5">
+                <circle cx="14" cy="188" r="3" fill="#3FA8CC"/><text x="22" y="191">eligible</text>
+                <circle cx="88" cy="188" r="3" fill="#C98A2E"/><text x="96" y="191">flagged</text>
+                <circle cx="168" cy="188" r="3" fill="#55656D"/><text x="176" y="191">ineligible</text>
               </g>
             </svg>
           </div>
@@ -592,21 +625,21 @@
           <h3>A solar farm's paperwork says one thing. What did the satellites see?</h3>
           <div class="proto__ps">
             <h4>The problem</h4>
-            <p>Before anyone lends against a solar asset, buys it, insures it or audits it, there is a reported record — a capacity, a build year, an owner. Almost none of it has been checked, and checking it has meant sending an engineer to each site.</p>
+            <p>A solar asset's reported record, its capacity, build year and owner, is almost never independently checked. Checking it has meant sending an engineer to each site.</p>
           </div>
           <div class="proto__ps">
             <h4>The solution</h4>
-            <p>Five of India's largest solar plants, 2,628 MW in total, tested against nine years of free satellite archives — Sentinel-2, Dynamic World, ERA5-Land, JRC Global Surface Water and Copernicus DEM. Five checks per asset produce a weighted risk score and a written argument you can disagree with. Every threshold is published, and where the evidence runs out the page says so instead of guessing: the construction check could not be resolved for any asset in the run, so every score is reported as a lower bound. It does not replace a site visit — it decides which sites are worth one.</p>
+            <p>Five of India's largest plants, 2,628 MW, tested against nine years of free satellite archives. Five checks per asset produce a weighted risk score that decides which sites are worth a visit.</p>
           </div>
           <a class="proto__link" href="https://nnk-coder.github.io/solar-asset-assessment/" rel="noopener">Open the live assessment</a>
         </div>
         <div>
           <div class="proto__vis">
             <svg viewBox="0 0 300 200" aria-label="Satellite footprint under analysis with a scanning line and risk score">
-              <rect width="300" height="200" fill="#11201C"/>
+              <rect width="300" height="200" fill="#0B2A38"/>
               <g opacity=".85">
-                <rect x="0" y="0" width="300" height="200" fill="#1B302A"/>
-                <g fill="#24413A">
+                <rect x="0" y="0" width="300" height="200" fill="#10323F"/>
+                <g fill="#19485C">
                   <rect x="14" y="20" width="60" height="26"/><rect x="84" y="20" width="60" height="26"/>
                   <rect x="154" y="20" width="60" height="26"/><rect x="224" y="20" width="60" height="26"/>
                   <rect x="14" y="56" width="60" height="26"/><rect x="84" y="56" width="60" height="26"/>
@@ -614,15 +647,15 @@
                   <rect x="14" y="92" width="60" height="26"/><rect x="84" y="92" width="60" height="26"/>
                   <rect x="154" y="92" width="60" height="26"/><rect x="224" y="92" width="60" height="26"/>
                 </g>
-                <path d="M0 132 Q70 124 150 136 T300 130" stroke="#33A392" stroke-width="2" fill="none" opacity=".45"/>
+                <path d="M0 132 Q70 124 150 136 T300 130" stroke="#3FA8CC" stroke-width="2" fill="none" opacity=".45"/>
               </g>
-              <rect class="scanline" x="0" y="8" width="300" height="2" fill="#33A392" opacity=".75"/>
-              <g font-family="Spectral, serif" fill="#F2F6F3">
+              <rect class="scanline" x="0" y="8" width="300" height="2" fill="#3FA8CC" opacity=".75"/>
+              <g font-family="Spectral, serif" fill="#EFF3F7">
                 <text x="14" y="178" font-size="30">35</text>
               </g>
-              <g font-family="IBM Plex Sans, sans-serif" fill="#8FA39A" font-size="9">
+              <g font-family="IBM Plex Sans, sans-serif" fill="#8CA8B5" font-size="9">
                 <text x="52" y="178">/100 risk score</text>
-                <text x="14" y="192" fill="#B8852A">worth a look</text>
+                <text x="14" y="192" fill="#C98A2E">worth a look</text>
               </g>
             </svg>
           </div>
@@ -638,31 +671,31 @@
           <h3>Detecting saplings before they have a crown to see</h3>
           <div class="proto__ps">
             <h4>The problem</h4>
-            <p>A young sapling has no canopy signature in RGB imagery, and at 10–30 m per pixel it occupies under 1% of a pixel — so pixel-level classification misses it entirely. For ARR monitoring that is the exact period you most need to measure, because it is when mortality happens.</p>
+            <p>A young sapling occupies under 1% of a 10 to 30 m pixel and has no canopy signature in RGB, so pixel classification misses it. That is the exact window ARR monitoring needs, because it is when mortality happens.</p>
           </div>
           <div class="proto__ps">
             <h4>The solution</h4>
-            <p>Use biochemistry instead of shape. Woody tissue absorbs at wavelengths grass does not, so 200 hyperspectral bands across 400–2500 nm resolve what RGB cannot — the lignin index around 1754 nm is the strongest signal. The pipeline computes five spectral indices, runs NNLS spectral unmixing to flag pixels containing as little as 20% sapling, and compares an SVM baseline against a 1D-CNN on the full band stack. A proof of concept on the Indian Pines AVIRIS scene, with a four-phase route to production dMRV and VM0047 integration.</p>
+            <p>Use biochemistry instead of shape: 200 hyperspectral bands resolve the lignin signal that RGB cannot. Spectral unmixing flags pixels as little as 20% sapling, with an SVM baseline compared against a 1D-CNN.</p>
           </div>
           <a class="proto__link" href="https://nnk-coder.github.io/hyperspectral-sapling-detection/" rel="noopener">Open the results and notebook</a>
         </div>
         <div>
           <div class="proto__vis">
             <svg viewBox="0 0 300 200" aria-label="Spectral signatures separating woody sapling from grass and mature canopy">
-              <rect width="300" height="200" fill="#11201C"/>
-              <g stroke="#2A413A" stroke-width="1">
+              <rect width="300" height="200" fill="#0B2A38"/>
+              <g stroke="#164458" stroke-width="1">
                 <path d="M30 20V170H286"/>
               </g>
               <path class="trace" d="M30 150 C70 148 86 92 104 70 C120 52 140 60 170 74 C200 88 228 70 286 58"
-                    stroke="#33A392" stroke-width="2" fill="none"/>
+                    stroke="#3FA8CC" stroke-width="2" fill="none"/>
               <path class="trace" style="animation-delay:.5s" d="M30 158 C72 156 90 116 108 100 C126 86 146 92 172 104 C202 118 230 104 286 96"
-                    stroke="#B8852A" stroke-width="2" fill="none" opacity=".9"/>
+                    stroke="#C98A2E" stroke-width="2" fill="none" opacity=".9"/>
               <path class="trace" style="animation-delay:1s" d="M30 162 C74 161 94 138 112 128 C132 118 150 122 174 130 C204 140 232 132 286 128"
-                    stroke="#8FA39A" stroke-width="2" fill="none" opacity=".8"/>
-              <g font-family="IBM Plex Sans, sans-serif" font-size="9" fill="#8FA39A">
+                    stroke="#8CA8B5" stroke-width="2" fill="none" opacity=".8"/>
+              <g font-family="IBM Plex Sans, sans-serif" font-size="9" fill="#8CA8B5">
                 <text x="30" y="185">400 nm</text><text x="246" y="185">2500 nm</text>
-                <circle cx="196" cy="18" r="3" fill="#33A392"/><text x="204" y="21">woody</text>
-                <circle cx="196" cy="32" r="3" fill="#B8852A"/><text x="204" y="35">grass</text>
+                <circle cx="196" cy="18" r="3" fill="#3FA8CC"/><text x="204" y="21">woody</text>
+                <circle cx="196" cy="32" r="3" fill="#C98A2E"/><text x="204" y="35">grass</text>
               </g>
             </svg>
           </div>
@@ -678,37 +711,37 @@
           <h3>Four bathing sites, one pre-dawn hour. How many people can actually stand there?</h3>
           <div class="proto__ps">
             <h4>The problem</h4>
-            <p>The Nashik–Trimbakeshwar Simhastha expects roughly 12 crore visitors, about four times the 2015 event, concentrated onto four Amrit Snan mornings. Crowd collapse at a Kumbh is not a freak event — it has a mechanism that repeats: more people are fed toward a point than the ground there can clear, and then something closes.</p>
+            <p>The Nashik Simhastha expects roughly 12 crore visitors, four times the 2015 event, concentrated into four mornings. Crowd collapse has a repeating mechanism: more people are fed toward a point than the ground can clear.</p>
           </div>
           <div class="proto__ps">
             <h4>The solution</h4>
-            <p>Measure the open ground at each site from public map data, work out what it can process in the busiest hour, and say where the people it cannot process are supposed to go. Then run leave-one-out on the route network to price a single closure, and check toilets and drinking water against national norms. The finding is uncomfortable and specific: 1,185,728 people with nowhere to go, four sites with no redundancy, 60,206 toilet seats required against 24 mapped. The page is equally explicit that four of six failure modes are foreseeable years ahead and two are not, because widening an approach route has a lead time of years, not hours.</p>
+            <p>Measure the open ground at each site, work out what it clears in the busiest hour, and say where the overflow is meant to go. The finding: 1,185,728 people with nowhere to go and 60,206 toilet seats required against 24 mapped.</p>
           </div>
           <a class="proto__link" href="https://nnk-coder.github.io/nashik-kumbh-readiness/" rel="noopener">Open the live assessment</a>
         </div>
         <div>
           <div class="proto__vis">
             <svg viewBox="0 0 300 200" aria-label="Processing capacity against arrivals at four bathing sites">
-              <rect width="300" height="200" fill="#11201C"/>
-              <g font-family="IBM Plex Sans, sans-serif" font-size="9" fill="#8FA39A">
+              <rect width="300" height="200" fill="#0B2A38"/>
+              <g font-family="IBM Plex Sans, sans-serif" font-size="9" fill="#8CA8B5">
                 <text x="16" y="28">Site capacity vs arrivals</text>
               </g>
               <g>
-                <rect x="16" y="46" width="200" height="14" fill="#2E463F"/>
-                <rect class="bar-grow" style="animation-delay:.2s" x="16" y="46" width="74" height="14" fill="#33A392"/>
-                <rect x="16" y="76" width="200" height="14" fill="#2E463F"/>
-                <rect class="bar-grow" style="animation-delay:.4s" x="16" y="76" width="52" height="14" fill="#33A392"/>
-                <rect x="16" y="106" width="200" height="14" fill="#2E463F"/>
-                <rect class="bar-grow" style="animation-delay:.6s" x="16" y="106" width="96" height="14" fill="#33A392"/>
-                <rect x="16" y="136" width="200" height="14" fill="#2E463F"/>
-                <rect class="bar-grow" style="animation-delay:.8s" x="16" y="136" width="42" height="14" fill="#33A392"/>
+                <rect x="16" y="46" width="200" height="14" fill="#174A60"/>
+                <rect class="bar-grow" style="animation-delay:.2s" x="16" y="46" width="74" height="14" fill="#3FA8CC"/>
+                <rect x="16" y="76" width="200" height="14" fill="#174A60"/>
+                <rect class="bar-grow" style="animation-delay:.4s" x="16" y="76" width="52" height="14" fill="#3FA8CC"/>
+                <rect x="16" y="106" width="200" height="14" fill="#174A60"/>
+                <rect class="bar-grow" style="animation-delay:.6s" x="16" y="106" width="96" height="14" fill="#3FA8CC"/>
+                <rect x="16" y="136" width="200" height="14" fill="#174A60"/>
+                <rect class="bar-grow" style="animation-delay:.8s" x="16" y="136" width="42" height="14" fill="#3FA8CC"/>
               </g>
-              <line x1="216" y1="38" x2="216" y2="158" stroke="#B8852A" stroke-width="1.5" stroke-dasharray="3 3"/>
-              <g font-family="IBM Plex Sans, sans-serif" font-size="9" fill="#B8852A">
+              <line x1="216" y1="38" x2="216" y2="158" stroke="#C98A2E" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <g font-family="IBM Plex Sans, sans-serif" font-size="9" fill="#C98A2E">
                 <text x="222" y="100">expected</text><text x="222" y="112">arrivals</text>
               </g>
-              <g font-family="Spectral, serif" fill="#F2F6F3"><text x="16" y="186" font-size="17">1,185,728</text></g>
-              <g font-family="IBM Plex Sans, sans-serif" font-size="9" fill="#8FA39A"><text x="110" y="186">with nowhere to go</text></g>
+              <g font-family="Spectral, serif" fill="#EFF3F7"><text x="16" y="186" font-size="17">1,185,728</text></g>
+              <g font-family="IBM Plex Sans, sans-serif" font-size="9" fill="#8CA8B5"><text x="110" y="186">with nowhere to go</text></g>
             </svg>
           </div>
           <p class="proto__cap">The gap between what the ground clears and who arrives.</p>
@@ -723,7 +756,7 @@
     <div class="row sec-head rise">
       <div class="row__mark">Capability</div>
       <div class="row__body">
-        <h2>What I am actually good at</h2>
+        <h2>Where I operate</h2>
       </div>
     </div>
     <div class="row rise">
@@ -731,8 +764,24 @@
       <div class="row__body row__body--wide">
         <div class="caps">
           <div class="cap">
+            <h3>Product strategy and roadmap ownership</h3>
+            <p>Vision, strategy and roadmap for an AI and dMRV platform answering to an enterprise funder, two registries and an external auditor at the same time. Discovery, prioritisation, acceptance criteria, release management and product analytics, with the roadmap defended against all three constituencies rather than sequenced for one.</p>
+          </div>
+          <div class="cap">
+            <h3>Operating model and cost</h3>
+            <p>SOP and workflow redesign, root-cause analysis and incentive design across a five-partner, 1,000-user delivery network. Roughly half of sapling loss eliminated and about $4M of programme value recovered, without raising planting spend to buy the problem down.</p>
+          </div>
+          <div class="cap">
+            <h3>Carbon markets and compliance</h3>
+            <p>Verra VCS and Isometric productised into shipped features and acceptance criteria. ARR project design, biochar value chain, feasibility and eligibility screening, chain of custody, and validation and verification support through third-party audit. Working literacy in CORSIA and ICVCM.</p>
+          </div>
+          <div class="cap">
+            <h3>The executive table</h3>
+            <p>Reported directly to the CEO on business development, technology and operations. Established Earthtree Enviro, the Indian subsidiary, and served as its Director for two years. Quarterly programme reporting into an enterprise client and external audit.</p>
+          </div>
+          <div class="cap">
             <h3>Methodology into shipped product</h3>
-            <p>Verra VCS and Gold Standard requirements translated into epics, acceptance criteria and releases — including the parts that constrain the data model rather than the interface. Digital MRV designed to produce evidence, not reports about evidence.</p>
+            <p>Verra VCS and Isometric requirements translated into epics, acceptance criteria and releases — including the parts that constrain the data model rather than the interface. Digital MRV designed to produce evidence, not reports about evidence.</p>
           </div>
           <div class="cap">
             <h3>AI and machine learning in production</h3>
@@ -748,7 +797,7 @@
           </div>
           <div class="cap">
             <h3>Origination and commercial</h3>
-            <p>Co-authored investment cases and funding proposals behind $100M+ of nature-based projects. Managed an enterprise client, five delivery partners, external auditors, and Legal and Compliance review on every release.</p>
+            <p>Co-authored investment cases and funding proposals behind $100M+ of nature-based projects. ICP definition, positioning and pricing, and vertical SaaS proposals into Indian enterprise accounts including Zomato, RPG and Infosys. A working network across carbon credit buyers, brokers, marketplaces and climate funds.</p>
           </div>
           <div class="cap">
             <h3>Analytics and operations at distance</h3>
@@ -768,54 +817,7 @@
   </div>
 </section>
 
-<section class="band" id="writing">
-  <div class="wrap">
-    <div class="row sec-head rise">
-      <div class="row__mark">Writing</div>
-      <div class="row__body">
-        <h2>Notes on making carbon claims hold up</h2>
-        <p>Short essays on measurement, methodology and the operational reality of carbon projects. First pieces landing from December 2026.</p>
-      </div>
-    </div>
-    <div class="row rise">
-      <div class="row__mark"></div>
-      <div class="row__body row__body--wide">
-        <div class="pieces">
-          <article class="piece">
-            <div class="piece__when">Dec 2026</div>
-            <div>
-              <h3>$4M of dead saplings was a workflow problem</h3>
-              <p>Why mortality in planting programmes is usually misdiagnosed as horticultural, and what changes when you trace it to incentives and reporting cadence instead.</p>
-            </div>
-          </article>
-          <article class="piece">
-            <div class="piece__when">Dec 2026</div>
-            <div>
-              <h3>Offline-first is a carbon integrity requirement</h3>
-              <p>If your evidence depends on connectivity your field teams do not have, you do not have evidence. Treating sync architecture as an MRV decision rather than a UX one.</p>
-            </div>
-          </article>
-          <article class="piece">
-            <div class="piece__when">Jan 2027</div>
-            <div>
-              <h3>Where satellite data stops and a field plot starts</h3>
-              <p>What remote sensing genuinely substitutes for in ARR measurement, what it cannot, and the cost of pretending otherwise until a verifier asks.</p>
-            </div>
-          </article>
-          <article class="piece">
-            <div class="piece__when">Jan 2027</div>
-            <div>
-              <h3>Productising a methodology</h3>
-              <p>Reading Verra VCS and Gold Standard as product requirements: which clauses become acceptance criteria, which become data model, and which become an operational SOP.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="background">
+<section class="band" id="background">
   <div class="wrap">
     <div class="row sec-head rise">
       <div class="row__mark">Background</div>
@@ -830,8 +832,12 @@
         <div class="tls">
           <div class="tl">
             <div class="tl__item">
+              <div class="tl__when">2026 — now</div>
+              <div class="tl__what"><strong>Independent Consultant</strong><span>Urestore Ecosolutions, Mumbai · climate project advisory, digital MRV architecture and proposal development</span></div>
+            </div>
+            <div class="tl__item">
               <div class="tl__when">2022 — 2026</div>
-              <div class="tl__what"><strong>Head of Product &amp; Business Operations</strong><span>Earthbanc AB — Stockholm / Mumbai · AI carbon intelligence and digital MRV</span></div>
+              <div class="tl__what"><strong>Head of Product &amp; Business Operations</strong><span>Earthbanc AB — Stockholm / Mumbai · AI carbon intelligence and digital MRV · concurrently Director of Earthtree Enviro, the Indian subsidiary</span></div>
             </div>
             <div class="tl__item">
               <div class="tl__when">2021 — 2022</div>
@@ -876,8 +882,9 @@
       <div class="row__body row__body--wide">
         <div class="end__in">
           <div>
-            <h2>If you are building measurement infrastructure for carbon markets, I want to hear about it.</h2>
-            <p>Open to senior product and operations roles in climate tech, and to consultancy on carbon project feasibility, methodology and MRV.</p>
+            <h2>If you are building measurement infrastructure for carbon markets or renewable energy, I want to hear about it.</h2>
+            <p>Open to Head of Product and Operations, VP Product, CPO and business development roles across climate tech and renewable energy, and to consultancy on project feasibility, methodology and MRV.</p>
+            <p>What drives me: pure intentions, innovation in technology, and healthy, scalable businesses that deliver measurable impact on lives and the environment.</p>
             <p class="end__note">India-based, open to relocation. For remote work, available across UK, EU, UAE, Singapore and Australia hours.</p>
           </div>
           <div class="end__links">
